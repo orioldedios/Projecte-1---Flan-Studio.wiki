@@ -27,4 +27,15 @@ Carlos Gálvez Github account and responsability
 -QA Testing.
 -GitHub:
 
+#Index
+
+    General Analysis
+
+    Design
+
+    UI
+
+    Audio
+
+    Art
 
