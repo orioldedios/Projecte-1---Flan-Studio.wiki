@@ -1,5 +1,3 @@
-#Design
-
 #Narrative structure
 
 The story begins when a helicopter drop a man in the middle of a jungle. In this place Super Joe, the main character of the game, have to move forward shooting all the enemies that appears in front of him. Also, meanwhile he is killing people he have to rescue some prisoners soldiers that are spread for the map. The narrative of this game is so simple  because there’s no story at all, in the game, the player have to overcome three missions that are splitted in three stages (each other more difficult than the others) but with exactly the same design in the three levels (missions).
