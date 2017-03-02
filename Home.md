@@ -12,4 +12,19 @@
 
 #Members
 Oriol de Dios Github account and responsability
--Management.
+## -Management.
+-GitHub:Oriol de Dios
+
+Pablo Rovira Github account and responsability
+-Art.
+-GitHub:
+
+Jonathan Molina Prados Github account and responsability
+-Code.
+-GitHub:
+
+Carlos Gálvez Github account and responsability
+-QA Testing.
+-GitHub:
+
+
