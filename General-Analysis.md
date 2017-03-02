@@ -21,3 +21,7 @@ After the original Commando was released, a lot of versions and sequels followed
 Commando won the award for the best shooting-game of 1986 according to the readers of Crash Magazine and the Golden Joystick Award for best arcade-style game of the year. 
 
 (foto estudio original+foto consola en la que se jugaba originalmente+screenshots de las diferentes versiones dichas)
+
+#Commando links to information/images
+
+(links de las páginas que habeis visitado a lo bibliografía)
