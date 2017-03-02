@@ -2,6 +2,20 @@
 
 The story begins when a helicopter drop a man in the middle of a jungle. In this place Super Joe, the main character of the game, have to move forward shooting all the enemies that appears in front of him. Also, meanwhile he is killing people he have to rescue some prisoners soldiers that are spread for the map. The narrative of this game is so simple  because there’s no story at all, in the game, the player have to overcome three missions that are splitted in three stages (each other more difficult than the others) but with exactly the same design in the three levels (missions).
 
+#Analysis of each level
+
+##Enemies
+
+(tabla con foto de cada tipo de enemigo,Nombre(si no lo encontramos nos lo inventamos),puntos de vida,puntos que da,Descripción,niveles donde se encuentra.
+
+##Power ups
+
+(power up arma y granada, power up vida, power up puntos, granadas)
+
+##Others
+
+(helicoptero, soldados aliados, tu, escaleras por donde bajar, edificios)
+
 #Gameplay
 
 In general, the gameplay of the game is so simple and is very difficult at the same time. It consists basicalli of shooting all time (with unlimited ammo) to a massive group of enemies meanwhile you are moving along the stage. Also, you can throw hand grenades for doing more damage and make more damage (but you have to catch it from the map). Along the levels, you don’t have to kill all the enemies that are in front of you (except if you are in the end of a stage) but when more soldiers you kill, more high is your score. Other way to get more points or special power-ups is saving some ally soldiers distributed for the game by overstep them. At first of the game you begin with three lives and the game is over if you lose all your lives (you can die for the soot from an enemy or if you touch them). 
