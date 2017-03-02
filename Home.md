@@ -12,7 +12,7 @@ This is a classic Capcom 80s arcade game. You are a soldier who must annihilate 
 
 (screenshoot de ejemplo)
 
-#Members
+#Members(falta poner cada github y linkearlo al vuestro al igual que los links del indice)
 Oriol de Dios Github account and responsability
 -Management.
 -GitHub:Oriol de Dios
