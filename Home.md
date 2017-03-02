@@ -8,7 +8,9 @@
 
 #Game description
 
-(descripción general juego+foto)
+This is a classic Capcom 80s arcade game. You are a soldier who must annihilate the enemy and rescue captives. Your weapons are a machine gun and grenades. The player takes control of a soldier named Super Joe, who starts by being dropped off in a jungle by a helicopter, and has to fight his way out singlehandedly, fending off a massive assault of enemy soldiers. 
+
+(screenshoot de ejemplo)
 
 #Members
 Oriol de Dios Github account and responsability
